@@ -3,3 +3,11 @@ Roll Number: 101
 College: AITS
 Branch: CSE
 Year: Final Year
+Skills:
+1. Java
+2. Python
+3. SQL
+4. HTML
+5. CSS
+
+Goal: Java Full Stack Developer
